@@ -161,16 +161,14 @@
                   <span class="mr-1.5 text-[10px] text-accent-text">&gt;</span>IDLE · NO TRACK
                 </div>
               </template>
-              <div
+              <LyricStage
                   v-else
-                  v-for="(line, i) in activeLines"
-                  :key="line.time"
-                  class="flex items-start transition-all duration-300"
-                  :class="i === activeLines.length - 1 ? 'font-bold text-medical-900' : 'text-medical-500'"
-              >
-                <span class="mr-1.5 shrink-0 text-[10px] text-accent-text" :class="{ 'animate-pulse': i === activeLines.length - 1 }">&gt;</span>
-                <span class="min-w-0 break-words">{{ line.text }}</span>
-              </div>
+                  :lines="parsedLyrics"
+                  :active-index="currentLineIndex"
+                  :track-key="player.nowPlaying?.music?.id || ''"
+                  :max-history="8"
+                  viewport-class="flex-1 min-h-[7rem]"
+              />
             </div>
           </div>
 

@@ -3,7 +3,9 @@
 >
 > *本项目参考自 [EveElseIf/MusicParty](https://github.com/EveElseIf/MusicParty)，85%的代码通过vibe coding完成开发。*
 > 
-> [演示地址](https://music.thornex.uk/)  [视频演示](https://www.bilibili.com/video/BV1LCVJ6QEmk)
+> [MusicParty-plus 正式站 · music.rin.red](https://music.rin.red/) · [English](https://music.rin.red/en/)
+>
+> [上游项目演示](https://music.thornex.uk/) · [上游视频演示](https://www.bilibili.com/video/BV1LCVJ6QEmk)
 
 > **本仓库是 [PluvIIter/MusicParty](https://github.com/PluvIIter/MusicParty) 的分支：MusicParty-plus。**
 > 在原作者代码基础上加入了队列公平性（严格轮转）、跨源解析失败自动降级、可视化与遥测的一批改动。
